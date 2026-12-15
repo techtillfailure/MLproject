@@ -383,9 +383,9 @@ Potential improvements include:
 
 ## 👨‍💻 Author
 
-**Your Name**
+**Rethesh Naik**
 
-GitHub: [Your GitHub Profile](https://github.com/YOUR-USERNAME)
+GitHub: [Techtillfailure]((https://github.com/techtillfailure))
 
 ---
 
